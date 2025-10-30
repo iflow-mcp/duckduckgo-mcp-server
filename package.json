@@ -1,5 +1,5 @@
 {
-  "name": "duckduckgo-mcp-server",
+  "name": "@iflow-mcp/duckduckgo-mcp-server",
   "version": "0.1.2",
   "description": "A TypeScript-based MCP server that provides DuckDuckGo search functionality.",
   "type": "module",
